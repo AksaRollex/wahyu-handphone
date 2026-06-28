@@ -1,7 +1,7 @@
 import Head from 'next/head'
 import styles from '../styles/Home.module.css'
 
-const WHATSAPP_NUMBER = '6289531854147' 
+const WHATSAPP_NUMBER = '6285749010318' 
 const WHATSAPP_BASE = `https://wa.me/${WHATSAPP_NUMBER}`
 
 // const products = [
@@ -155,7 +155,7 @@ export default function Home() {
       <section className={styles.hero}>
         <div className={styles.heroGlow} />
         <div className={styles.heroContent}>
-          <div className={styles.heroBadge}>✨ Terpercaya sejak 2015</div>
+          <div className={styles.heroBadge}>✨ Terpercaya sejak 2018</div>
           <h1 className={styles.heroTitle}>
             Temukan HP Impianmu<br />
             <span className={styles.heroGold}>di Wahyu Handphone</span>
@@ -328,7 +328,7 @@ export default function Home() {
                 <div className={styles.kontakIcon}>💬</div>
                 <div>
                   <div className={styles.kontakLabel}>WhatsApp</div>
-                  <div className={styles.kontakValue}>62895-3185-4147</div>
+                  <div className={styles.kontakValue}>6285749010318</div>
                   <a
                     href={waHref('Halo Wahyu Handphone!')}
                     target="_blank"
@@ -366,7 +366,7 @@ export default function Home() {
               <span className={styles.logoIcon}>📱</span>
               <span className={styles.logoText}>Wahyu <span className={styles.logoGold}>Handphone</span></span>
             </div>
-            <p className={styles.footerText}>Jual beli iPhone &amp; Android terpercaya di Kediri.</p>
+            <p className={styles.footerText}>Jual beli iPhone &amp; Android terpercaya di Surabaya.</p>
             <a
               href={waHref('Halo Wahyu Handphone!')}
               target="_blank"
